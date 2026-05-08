@@ -1,27 +1,50 @@
 <!DOCTYPE html>
-<html>
+<html lang="en">
 <head>
+    <meta charset="UTF-8">
     <title>Arijit Singh</title>
     <style>
-        body {
-            font-family: Arial;
-            background-color: #e6f2ff;
-            text-align: center;
+        body{
+            margin:0;
+            height:100vh;
+            display:flex;
+            justify-content:center;
+            align-items:center;
+            font-family:Arial, sans-serif;
+            background:linear-gradient(135deg,#36d1dc,#5b86e5);
         }
-        img {
-            width: 300px;
-            border-radius: 10px;
+        .card{
+            width:350px;
+            background:white;
+            padding:25px;
+            border-radius:20px;
+            text-align:center;
+            box-shadow:0 5px 20px rgba(0,0,0,0.3);
+            transition:0.4s;
+        }
+        .card:hover{
+            transform:scale(1.05);
+        }
+        img{
+            width:250px;
+            height:250px;
+            object-fit:cover;
+            border-radius:15px;
+        }
+        h1{
+            color:#2563eb;
         }
     </style>
 </head>
 <body>
-
+<div class="card">
     <h1>Arijit Singh</h1>
-
-    <img src="https://i.imgur.com/2nCt3Sbl.jpg" alt="Arijit Singh">
-
-    <p>Arijit Singh is one of the most loved playback singers in India.</p>
-    <p>Famous Songs: Tum Hi Ho, Kesariya, Channa Mereya</p>
-
+    <img src="https://i.ibb.co/ch6Qy4K7/arijit.jpg" alt="Arijit Singh">
+    <h3>Popular Songs</h3>
+    <p>Tum Hi Ho</p>
+    <p>Kesariya</p>
+    <p>Channa Mereya</p>
+    <p>India's most loved playback singer 🎶</p>
+</div>
 </body>
 </html>
